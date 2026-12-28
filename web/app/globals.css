@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-cream text-ink antialiased; }
+h1, h2 { @apply font-serif; }
+button { @apply font-bold; }
